@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %} Home Page {% endblock title %}
+
+{%block content %}
+{% for country in all_countries_list %}
+    <div class="country-entry">
+        <h2><a href="{% url 'country_detail' country.pk %}">{{country.name}}</a></h2>
+    </div>
+{% endfor %}
+{% endblock content %}

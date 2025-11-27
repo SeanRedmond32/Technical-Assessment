@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Search{% endblock title %}
+{% block content %}
+<h1>Search Results</h1>
+    {% for country in country_list %}
+        <div class="country-entry">
+            <h2><a href="{% url 'country_detail' country.pk %}">{{country.name}}</a></h2>
+        </div>
+    {% endfor %}
+{% endblock content %}

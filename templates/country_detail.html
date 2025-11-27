@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="country-detail">
+    <h1>{{ country.name }}</h1>
+    <p><strong>Continent:</strong> {{ country.continent }}</p>
+    <p><strong>Description:</strong> {{ country.description }}</p>
+</div>
+{% endblock content %}
